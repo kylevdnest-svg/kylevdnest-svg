@@ -32,7 +32,7 @@ The hosted preview uses fictional records and offline demonstrations. Real HTTP 
 | --- | --- |
 | Practice Accountability | Accounting-practice SaaS in pre-pilot development; multi-tenant architecture, workflow automation and accounting integrations |
 | Business messaging automation | WhatsApp-based business workflows and third-party API integration |
-| [Bytevoice](https://github.com/kylevdnest-svg/Bytevoice) | Branding-first invoicing SaaS in development |
+| Bytevoice | Branding-first invoicing SaaS in development (private repository) |
 | StockByte | Inventory management and audit-oriented business software in development |
 
 Commercial project source and customer information remain private.
